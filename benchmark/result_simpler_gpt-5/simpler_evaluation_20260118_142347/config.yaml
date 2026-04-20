@@ -1,0 +1,55 @@
+policy_model: vla
+ckpt_path: 200k_2
+robot: widowx
+policy_setup: widowx_bridge
+env_name: StackGreenCubeOnYellowCubeBakedTexInScene-v0
+scene_name: bridge_table_1_v1
+additional_env_save_tags: octo_init_rng_0
+control_freq: 5
+sim_freq: 500
+max_episode_steps: 240
+enable_raytracing: false
+obs_camera_name: null
+action_scale: 1.0
+rgb_overlay_path: simpler/ManiSkill2_real2sim/data/real_inpainting/bridge_real_eval_1.png
+robot_init_x_range:
+- 0.147
+- 0.147
+- 1
+robot_init_y_range:
+- 0.028
+- 0.028
+- 1
+robot_init_rot_quat_center:
+- 0
+- 0
+- 0
+- 1
+robot_init_rot_rpy_range:
+- 0
+- 0
+- 1
+- 0
+- 0
+- 1
+- 0
+- 0
+- 1
+obj_variation_mode: episode
+obj_episode_range:
+- 0
+- 1
+log_level: INFO
+tf_memory_limit: 3072
+octo_init_rng: 0
+image_size:
+- 224
+- 224
+verbose: false
+replan_step: 20
+base_url: http://localhost:9500
+use_delta: true
+action_ensemble_horizon: 7
+adaptive_ensemble_alpha: 0.1
+action_ensemble: false
+output_dir: ./result_simpler_gpt-5

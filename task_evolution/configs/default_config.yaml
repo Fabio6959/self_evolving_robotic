@@ -1,0 +1,34 @@
+ablation_study:
+  enable_task_evolution_loop: true
+  enable_skill_graph_save: true
+  enable_skill_graph_load: true
+
+task_evolution:
+  max_recursion_depth: 5
+  max_meta_instruction_attempts: 3
+  enable_skill_graph: true
+  use_controller: true
+
+meta_instruction:
+  enable_physics_check: true
+  max_candidates: 5
+
+failure_analyzer:
+  enable_visual_analysis: true
+  enable_motion_analysis: true
+
+success_handler:
+  save_success_data: true
+  success_data_dir: "data/success_data"
+
+skill_graph:
+  graph_path: "data/skill_graph/skill_graph.json"
+  auto_save: true
+
+logging:
+  level: "INFO"
+  log_dir: "logs"
+
+controller:
+  base_url: "http://localhost:9500"
+  timeout: 120
